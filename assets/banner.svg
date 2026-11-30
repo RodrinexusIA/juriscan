@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/><stop offset=".6" stop-color="#0B1426"/><stop offset="1" stop-color="#12213F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B38D3A"/><stop offset="1" stop-color="#E9CF8A"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".04"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#D8B25A"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+      .st { fill: #FFFFFF; fill-opacity: .05; stroke: #FFFFFF; stroke-opacity: .15; }
+      .in { opacity: 0; animation: in .8s ease-out forwards; }
+      .d1 { animation-delay: .2s; } .d2 { animation-delay: .4s; }
+      @keyframes in { to { opacity: 1; } }
+      .flow { stroke-dasharray: 5 6; animation: f 1.3s linear infinite; }
+      @keyframes f { to { stroke-dashoffset: -11; } }
+    </style>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="5" rx="2" fill="url(#gold)"/>
+
+  <g class="t">
+    <text x="640" y="80" text-anchor="middle" class="m in" font-size="15" letter-spacing="5" fill="#D8B25A">LEGAL CREDIT INTELLIGENCE · BRAZIL</text>
+    <text x="640" y="160" text-anchor="middle" class="in d1" font-size="84" font-weight="700" letter-spacing="14" fill="#F7F4EC">JURIS<tspan fill="url(#gold)">|</tspan>CAN</text>
+    <text x="640" y="206" text-anchor="middle" class="in d1" font-size="24" fill="#F7F4EC" fill-opacity=".82">Explainable AI that finds, checks and delivers precatórios and RPVs</text>
+    <text x="640" y="238" text-anchor="middle" class="in d1" font-size="24" fill="#F7F4EC" fill-opacity=".82">from 60 public court data indices.</text>
+  </g>
+
+  <!-- stage strip: 5 x 216, gap 24, start 52 -->
+  <g class="t in d2" font-size="16" font-weight="700" fill="#F7F4EC" text-anchor="middle">
+    <rect x="52" y="282" width="216" height="64" rx="12" class="st"/><text x="160" y="310">Sources</text>
+    <text x="160" y="331" class="m" font-size="11" font-weight="400" fill="#D8B25A">DATAJUD / CNJ</text>
+    <rect x="292" y="282" width="216" height="64" rx="12" class="st"/><text x="400" y="310">Capture</text>
+    <text x="400" y="331" class="m" font-size="11" font-weight="400" fill="#D8B25A">ONE CASE, ONE READ</text>
+    <rect x="532" y="282" width="216" height="64" rx="12" fill="#D8B25A" fill-opacity=".12" stroke="#D8B25A" stroke-opacity=".8"/><text x="640" y="310">Intelligence</text>
+    <text x="640" y="331" class="m" font-size="11" font-weight="400" fill="#E9CF8A">EXPLAINED SCORE</text>
+    <rect x="772" y="282" width="216" height="64" rx="12" class="st"/><text x="880" y="310">Agents &amp; audit</text>
+    <text x="880" y="331" class="m" font-size="11" font-weight="400" fill="#D8B25A">PLAN · APPROVE · CHECK</text>
+    <rect x="1012" y="282" width="216" height="64" rx="12" class="st"/><text x="1120" y="310">Delivery</text>
+    <text x="1120" y="331" class="m" font-size="11" font-weight="400" fill="#D8B25A">CRM · API · ALERTS</text>
+  </g>
+  <g stroke="#D8B25A" stroke-width="2" fill="none" marker-end="url(#arr)" class="in d2">
+    <path d="M270 314H289" class="flow"/><path d="M510 314H529" class="flow"/><path d="M750 314H769" class="flow"/><path d="M990 314H1009" class="flow"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1426"/><stop offset="1" stop-color="#07101F"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+      .c { fill: #FFFFFF; fill-opacity: .045; stroke: #FFFFFF; stroke-opacity: .13; }
+      .n { font-size: 30px; font-weight: 700; fill: #D8B25A; }
+      .h { font-size: 18px; font-weight: 700; fill: #F7F4EC; }
+      .s { font-size: 13.5px; fill: #F7F4EC; fill-opacity: .74; }
+    </style>
+  </defs>
+  <rect width="1280" height="330" rx="18" fill="url(#bg)"/>
+  <text x="48" y="58" class="t" font-size="24" font-weight="700" fill="#F7F4EC">The path of every credit</text>
+  <text x="48" y="84" class="t" font-size="14" fill="#F7F4EC" fill-opacity=".6">Six steps between a public court record and a deal a buyer can act on.</text>
+  <path d="M48 124H1232" stroke="#D8B25A" stroke-opacity=".35" stroke-width="2"/>
+  <!-- 6 cards: width 184, gap 16, start 48 -->
+  <g class="t">
+    <g transform="translate(48 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" class="c"/><text x="18" y="84" class="m n">01</text><text x="18" y="114" class="h">Capture</text><text x="18" y="140" class="s">Official sources read</text><text x="18" y="158" class="s">against the buyer's</text><text x="18" y="176" class="s">thesis.</text></g>
+    <g transform="translate(248 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" class="c"/><text x="18" y="84" class="m n">02</text><text x="18" y="114" class="h">Cross-match</text><text x="18" y="140" class="s">Debtor entity, creditor</text><text x="18" y="158" class="s">and thesis criteria.</text></g>
+    <g transform="translate(448 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" class="c"/><text x="18" y="84" class="m n">03</text><text x="18" y="114" class="h">AI reading</text><text x="18" y="140" class="s">Phase, risk and data</text><text x="18" y="158" class="s">of each case.</text></g>
+    <g transform="translate(648 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" fill="#D8B25A" fill-opacity=".1" stroke="#D8B25A" stroke-opacity=".75"/><text x="18" y="84" class="m n">04</text><text x="18" y="114" class="h">Score</text><text x="18" y="140" class="s">A number with its</text><text x="18" y="158" class="s">factors explained.</text></g>
+    <g transform="translate(848 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" class="c"/><text x="18" y="84" class="m n">05</text><text x="18" y="114" class="h">Verification</text><text x="18" y="140" class="s">Every field with its</text><text x="18" y="158" class="s">origin, ready to check.</text></g>
+    <g transform="translate(1048 110)"><circle cx="20" cy="14" r="7" fill="#D8B25A"/><rect y="40" width="184" height="150" rx="14" class="c"/><text x="18" y="84" class="m n">06</text><text x="18" y="114" class="h">Delivery</text><text x="18" y="140" class="s">CRM, exports and API,</text><text x="18" y="158" class="s">then alerts.</text></g>
+  </g>
+</svg>
