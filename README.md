@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="JURISCAN: explainable AI that finds, checks and delivers precatórios and RPVs from 60 public court data indices" />
+  <img src="./assets/banner-white.svg" width="100%" alt="JURISCAN: explainable AI that finds, checks and delivers precatórios and RPVs from 60 public court data indices" />
 </p>
 
 <p align="center">
