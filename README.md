@@ -23,6 +23,10 @@ In legal work, a number without a source is worthless. Every field JURISCAN deli
   <img src="./assets/stats.svg" width="100%" alt="60 court data indices, 2,200+ automated tests, 5 engine layers, 1 engineer from design to deploy" />
 </p>
 
+### O problema
+
+Quem compra precatório perde tempo com lista fria: crédito já cedido, já pago, desatualizado ou fora da tese. A JURISCAN audita os processos que o cliente já fechou, levanta os critérios que mais negociam e entrega só crédito filtrado para aquela tese, com credor identificado, ofício conferido onde o tribunal publica, fonte e data. Nada de lista fria.
+
 ## The path of every credit
 
 <p align="center">
